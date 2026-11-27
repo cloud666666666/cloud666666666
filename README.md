@@ -48,10 +48,10 @@
 
 | Upstream | PRs | What I built |
 |---|---|---|
-| **[syswonder/robonix](https://github.com/syswonder/robonix)** ★421 | [#241](https://github.com/syswonder/robonix/pull/241) 等 | HC-SR04 / BM01 压感传感器 ROS2 驱动 + CLI 增强 |
-| **[robonix-package-catalog](https://github.com/syswonder/robonix-package-catalog)** | #60 #68 #75 #77 #82 #83 #86 等 9 个 | Piper + LinkerHand O6、Lynx S10、ARM7AIX 7-DoF、抓取 skill 的 catalog 注册与真机部署 |
-| **[skill-qmzs-grasp-rbnx](https://github.com/syswonder/skill-qmzs-grasp-rbnx)** | [#1](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/1)–[#8](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/8) 全部 | 抓取 skill 从命名规范到 v0.1.3 的完整落地(含真机验证记录) |
 | **[ooboqoo/shiping](https://github.com/ooboqoo/shiping)** ★1.2k | [#146](https://github.com/ooboqoo/shiping/pull/146) | 手机端远程控制:截图 / 追加 / 停止 / 翻页 |
+| **[syswonder/robonix](https://github.com/syswonder/robonix)** ★421 | [#241](https://github.com/syswonder/robonix/pull/241) 等 | HC-SR04 / BM01 压感传感器 ROS2 驱动 + CLI 增强 |
+| **[robonix-package-catalog](https://github.com/syswonder/robonix-package-catalog)** ★7 | #60 #68 #75 #77 #82 #83 #86 等 9 个 | Piper + LinkerHand O6、Lynx S10、ARM7AIX 7-DoF、抓取 skill 的 catalog 注册与真机部署 |
+| **[skill-qmzs-grasp-rbnx](https://github.com/syswonder/skill-qmzs-grasp-rbnx)** | [#1](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/1)–[#8](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/8) 全部 | 抓取 skill 从命名规范到 v0.1.3 的完整落地(含真机验证记录) |
 
 ### 🧩 AI Applications
 
