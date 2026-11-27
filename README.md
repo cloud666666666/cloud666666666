@@ -28,6 +28,12 @@
 ![Go](https://img.shields.io/badge/Go-0A0F1A?style=flat-square&logo=go&logoColor=00E5FF)
 ![Vue](https://img.shields.io/badge/Vue-0A0F1A?style=flat-square&logo=vuedotjs&logoColor=00E5FF)
 ![Linux](https://img.shields.io/badge/Linux-0A0F1A?style=flat-square&logo=linux&logoColor=00E5FF)
+![C++](https://img.shields.io/badge/C%2B%2B-0A0F1A?style=flat-square&logo=cplusplus&logoColor=00E5FF)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0A0F1A?style=flat-square&logo=ubuntu&logoColor=00E5FF)
+![Docker](https://img.shields.io/badge/Docker-0A0F1A?style=flat-square&logo=docker&logoColor=00E5FF)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-0A0F1A?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-0A0F1A?style=flat-square&logo=huggingface&logoColor=00E5FF)
+![Git](https://img.shields.io/badge/Git-0A0F1A?style=flat-square&logo=git&logoColor=00E5FF)
 
 ### 🤖 Embodied AI
 
@@ -36,7 +42,16 @@
 | 🦾 **[AIIT-Roboarm](https://github.com/cloud666666666/AIIT-Roboarm)** | Piper 机械臂 + 深度相机 + YOLO:自动抓取、VLA 数据采集(LeRobot 格式),完整硬件/环境文档 |
 | 🧠 **[AIIT-openpi](https://github.com/cloud666666666/AIIT-openpi)** | Physical Intelligence openpi 的 Piper 适配:Piper policy、微调配置、checkpoint 分析 |
 | 🛠️ **[roboarm-lerobot](https://github.com/cloud666666666/roboarm-lerobot)** | HuggingFace LeRobot 框架的机械臂适配 |
-| 🔗 **[robonix](https://github.com/cloud666666666/robonix)** | 具身智能操作系统(EAIOS),项目组成员 |
+| 🔗 **[robonix](https://github.com/syswonder/robonix)** | 具身智能操作系统(EAIOS),项目组成员 · 上游 16 PR merged(catalog / skill / 驱动 / 真机部署) |
+
+### 🌍 Open Source Contributions
+
+| Upstream | PRs | What I built |
+|---|---|---|
+| **[syswonder/robonix](https://github.com/syswonder/robonix)** ★421 | [#241](https://github.com/syswonder/robonix/pull/241) 等 | HC-SR04 / BM01 压感传感器 ROS2 驱动 + CLI 增强 |
+| **[robonix-package-catalog](https://github.com/syswonder/robonix-package-catalog)** | #60 #68 #75 #77 #82 #83 #86 等 9 个 | Piper + LinkerHand O6、Lynx S10、ARM7AIX 7-DoF、抓取 skill 的 catalog 注册与真机部署 |
+| **[skill-qmzs-grasp-rbnx](https://github.com/syswonder/skill-qmzs-grasp-rbnx)** | [#1](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/1)–[#8](https://github.com/syswonder/skill-qmzs-grasp-rbnx/pull/8) 全部 | 抓取 skill 从命名规范到 v0.1.3 的完整落地(含真机验证记录) |
+| **[ooboqoo/shiping](https://github.com/ooboqoo/shiping)** ★1.2k | [#146](https://github.com/ooboqoo/shiping/pull/146) | 手机端远程控制:截图 / 追加 / 停止 / 翻页 |
 
 ### 🧩 AI Applications
 
@@ -51,8 +66,6 @@
 | Project | Stars | Description |
 |---------|-------|-------------|
 | 📊 **[ExcelMind](https://github.com/cloud666666666/ExcelMind)** | 42★ | Excel 智能分析助手:自然语言查询、ECharts 可视化、多表联查(fork 维护) |
-| 🎟️ **[damai](https://github.com/cloud666666666/damai)** | 17★ | 大麦抢票工具 |
-| 🎮 **[DeltaForceAutoBuy](https://github.com/cloud666666666/DeltaForceAutoBuy)** | 14★ | 游戏交易行自动购买 |
 | 🔄 **[orchids2api](https://github.com/cloud666666666/orchids2api)** | 4★ | Go 语言 API 代理:多账号负载均衡 |
 | 📦 **[bytedance](https://github.com/cloud666666666/bytedance)** | 2★ | Go 订单服务 |
 | 🐾 **[dsh-pet-ccswitch](https://github.com/cloud666666666/dsh-pet-ccswitch)** | 0★ | 桌宠搬家:把 DeepSeek Harness 的 dsh-pet 独立出来,接到 CC Switch 上(Windows) |
